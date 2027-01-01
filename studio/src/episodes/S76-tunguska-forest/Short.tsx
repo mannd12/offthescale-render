@@ -245,7 +245,7 @@ const h1: Shot = ({ f }) => (
 );
 
 const end: Shot = ({ f }) => (
-  <EndShot f={f} stops={SKY.taiga} q={["HOW BIG WAS", "IT?"]}>
+  <EndShot f={f} stops={SKY.taiga} q={["HOW BIG WAS", "TUNGUSKA?"]}>
     <g opacity={0.5}>
       <Pine x={930} y={1330} h={200} fall={1} dir={1} bare />
     </g>

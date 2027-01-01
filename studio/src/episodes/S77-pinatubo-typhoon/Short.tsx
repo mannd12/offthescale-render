@@ -111,10 +111,10 @@ const d1: Shot = ({ f }) => (
 );
 
 /** e - nearly 20 million tons of sulfur dioxide into the stratosphere. */
-const Strat: React.FC = () => (
+const Strat: React.FC<{ label?: number }> = ({ label = 0.8 }) => (
   <g>
     <rect x={0} y={440} width={W} height={280} fill="#4F7A80" opacity={0.35} />
-    <T x={540} y={600} text="STRATOSPHERE" size={44} color={C.cream} opacity={0.8} />
+    <T x={540} y={600} text="STRATOSPHERE" size={44} color={C.cream} opacity={label} />
   </g>
 );
 const e1: Shot = ({ f, n }) => {
@@ -122,7 +122,8 @@ const e1: Shot = ({ f, n }) => {
   return (
     <g>
       <Sky stops={SKY.teal} x={0} y={0} w={W} h={1920} />
-      <Strat />
+      {/* the label fades as the blocks rise into the band, so they never sit on top of it */}
+      <Strat label={0.8 * Math.max(0, 1 - 2.5 * k)} />
       {Array.from({ length: 20 }, (_, i) => {
         const col = i % 5;
         const row = Math.floor(i / 5);
