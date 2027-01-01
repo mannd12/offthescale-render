@@ -1,0 +1,74 @@
+[
+  {
+    "scene": "cold",
+    "index": 0,
+    "text": "This volcano had one of the biggest eruptions in ten thousand years, and most of its ash fell into the sea.",
+    "file": "S74-tambora-sea/vo/cold-00.wav",
+    "seconds": 8.79,
+    "pauseAfter": 0.55,
+    "estimated": true
+  },
+  {
+    "scene": "cold",
+    "index": 1,
+    "text": "It was Tambora, in Indonesia, in April 1815.",
+    "file": "S74-tambora-sea/vo/cold-01.wav",
+    "seconds": 3.62,
+    "pauseAfter": 0.55,
+    "estimated": true
+  },
+  {
+    "scene": "cold",
+    "index": 2,
+    "text": "It lost its peak, and left a hole six kilometres wide and more than a kilometre deep.",
+    "file": "S74-tambora-sea/vo/cold-02.wav",
+    "seconds": 7.17,
+    "pauseAfter": 0.55,
+    "estimated": true
+  },
+  {
+    "scene": "cold",
+    "index": 3,
+    "text": "Enough ash went up to dim the sunlight, and 1816 became the year without a summer.",
+    "file": "S74-tambora-sea/vo/cold-03.wav",
+    "seconds": 6.77,
+    "pauseAfter": 0.55,
+    "estimated": true
+  },
+  {
+    "scene": "cold",
+    "index": 4,
+    "text": "But most of it came down over the Java Sea and nearby islands, across more than half a million square kilometres.",
+    "file": "S74-tambora-sea/vo/cold-04.wav",
+    "seconds": 8.79,
+    "pauseAfter": 0.55,
+    "estimated": true
+  },
+  {
+    "scene": "cold",
+    "index": 5,
+    "text": "That far-off ash is known only from reports written in 1815, so an eruption this big can almost vanish from the rock record.",
+    "file": "S74-tambora-sea/vo/cold-05.wav",
+    "seconds": 9.6,
+    "pauseAfter": 0.55,
+    "estimated": true
+  },
+  {
+    "scene": "cold",
+    "index": 6,
+    "text": "So how big was Tambora, on the official scale? And how many like it have we missed?",
+    "file": "S74-tambora-sea/vo/cold-06.wav",
+    "seconds": 7.35,
+    "pauseAfter": 0.55,
+    "estimated": true
+  },
+  {
+    "scene": "cold",
+    "index": 7,
+    "text": "The full video on our channel has the answer. Like and subscribe so you don't miss the next one.",
+    "file": "S74-tambora-sea/vo/cold-07.wav",
+    "seconds": 8.06,
+    "pauseAfter": 0.55,
+    "estimated": true
+  }
+]

@@ -1,0 +1,83 @@
+[
+  {
+    "scene": "cold",
+    "index": 0,
+    "text": "This volcano erupted while a typhoon was passing, and the storm's winds blew its ash in every direction.",
+    "file": "S77-pinatubo-typhoon/vo/cold-00.wav",
+    "seconds": 7.58,
+    "pauseAfter": 0.55,
+    "estimated": true
+  },
+  {
+    "scene": "cold",
+    "index": 1,
+    "text": "It was Mount Pinatubo, in the Philippines, on the fifteenth of June, 1991.",
+    "file": "S77-pinatubo-typhoon/vo/cold-01.wav",
+    "seconds": 5.75,
+    "pauseAfter": 0.55,
+    "estimated": true
+  },
+  {
+    "scene": "cold",
+    "index": 2,
+    "text": "The ash cloud rose thirty-five kilometres, and satellites tracked it several times around the globe.",
+    "file": "S77-pinatubo-typhoon/vo/cold-02.wav",
+    "seconds": 6.36,
+    "pauseAfter": 0.55,
+    "estimated": true
+  },
+  {
+    "scene": "cold",
+    "index": 3,
+    "text": "Fine ash fell as far away as the Indian Ocean.",
+    "file": "S77-pinatubo-typhoon/vo/cold-03.wav",
+    "seconds": 4.23,
+    "pauseAfter": 0.55,
+    "estimated": true
+  },
+  {
+    "scene": "cold",
+    "index": 4,
+    "text": "Its eruptions put nearly twenty million tons of sulfur dioxide into the stratosphere.",
+    "file": "S77-pinatubo-typhoon/vo/cold-04.wav",
+    "seconds": 5.45,
+    "pauseAfter": 0.55,
+    "estimated": true
+  },
+  {
+    "scene": "cold",
+    "index": 5,
+    "text": "That gas spread around the world, and for about two years, the whole planet cooled by about half a degree.",
+    "file": "S77-pinatubo-typhoon/vo/cold-05.wav",
+    "seconds": 8.49,
+    "pauseAfter": 0.55,
+    "estimated": true
+  },
+  {
+    "scene": "cold",
+    "index": 6,
+    "text": "And so much magma came out that the summit collapsed, leaving a hole two and a half kilometres across.",
+    "file": "S77-pinatubo-typhoon/vo/cold-06.wav",
+    "seconds": 7.98,
+    "pauseAfter": 0.55,
+    "estimated": true
+  },
+  {
+    "scene": "cold",
+    "index": 7,
+    "text": "Yet it was only the second-largest eruption of its century. So where does it sit on the official scale?",
+    "file": "S77-pinatubo-typhoon/vo/cold-07.wav",
+    "seconds": 8.06,
+    "pauseAfter": 0.55,
+    "estimated": true
+  },
+  {
+    "scene": "cold",
+    "index": 8,
+    "text": "The full video on our channel has the answer. Like and subscribe so you don't miss the next one.",
+    "file": "S77-pinatubo-typhoon/vo/cold-08.wav",
+    "seconds": 8.06,
+    "pauseAfter": 0.55,
+    "estimated": true
+  }
+]

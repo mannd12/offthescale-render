@@ -1,0 +1,83 @@
+[
+  {
+    "scene": "cold",
+    "index": 0,
+    "text": "After this earthquake, a hundred and sixty springs in Yellowstone erupted as geysers for the first time on record.",
+    "file": "S75-hebgen-geysers/vo/cold-00.wav",
+    "seconds": 7.98,
+    "pauseAfter": 0.55,
+    "estimated": true
+  },
+  {
+    "scene": "cold",
+    "index": 1,
+    "text": "It was August 1959, near Hebgen Lake in Montana, just outside the park.",
+    "file": "S75-hebgen-geysers/vo/cold-01.wav",
+    "seconds": 5.65,
+    "pauseAfter": 0.55,
+    "estimated": true
+  },
+  {
+    "scene": "cold",
+    "index": 2,
+    "text": "By the next day, at least two hundred and eighty-nine springs had erupted as geysers.",
+    "file": "S75-hebgen-geysers/vo/cold-02.wav",
+    "seconds": 6.36,
+    "pauseAfter": 0.55,
+    "estimated": true
+  },
+  {
+    "scene": "cold",
+    "index": 3,
+    "text": "And at least five hundred and ninety springs turned murky.",
+    "file": "S75-hebgen-geysers/vo/cold-03.wav",
+    "seconds": 4.23,
+    "pauseAfter": 0.55,
+    "estimated": true
+  },
+  {
+    "scene": "cold",
+    "index": 4,
+    "text": "Nearby, the ground broke along faults, into steps up to about six metres high.",
+    "file": "S75-hebgen-geysers/vo/cold-04.wav",
+    "seconds": 6.06,
+    "pauseAfter": 0.55,
+    "estimated": true
+  },
+  {
+    "scene": "cold",
+    "index": 5,
+    "text": "Hebgen Lake sloshed back and forth, and its waves went over the dam a few times. The dam held.",
+    "file": "S75-hebgen-geysers/vo/cold-05.wav",
+    "seconds": 8.16,
+    "pauseAfter": 0.55,
+    "estimated": true
+  },
+  {
+    "scene": "cold",
+    "index": 6,
+    "text": "And one fresh crack in the ground turned, in about two and a half years, into a brand-new geyser: Seismic Geyser.",
+    "file": "S75-hebgen-geysers/vo/cold-06.wav",
+    "seconds": 8.99,
+    "pauseAfter": 0.55,
+    "estimated": true
+  },
+  {
+    "scene": "cold",
+    "index": 7,
+    "text": "So how big was the earthquake that woke them all up?",
+    "file": "S75-hebgen-geysers/vo/cold-07.wav",
+    "seconds": 4.64,
+    "pauseAfter": 0.55,
+    "estimated": true
+  },
+  {
+    "scene": "cold",
+    "index": 8,
+    "text": "The full video on our channel has the answer. Like and subscribe so you don't miss the next one.",
+    "file": "S75-hebgen-geysers/vo/cold-08.wav",
+    "seconds": 8.06,
+    "pauseAfter": 0.55,
+    "estimated": true
+  }
+]

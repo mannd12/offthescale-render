@@ -1,0 +1,83 @@
+[
+  {
+    "scene": "cold",
+    "index": 0,
+    "text": "This space rock blew up over Chelyabinsk, and its dust went all the way around the planet.",
+    "file": "S79-chelyabinsk-belt/vo/cold-00.wav",
+    "seconds": 7.17,
+    "pauseAfter": 0.55,
+    "estimated": true
+  },
+  {
+    "scene": "cold",
+    "index": 1,
+    "text": "It was shortly after dawn on the fifteenth of February, 2013, over Russia.",
+    "file": "S79-chelyabinsk-belt/vo/cold-01.wav",
+    "seconds": 5.65,
+    "pauseAfter": 0.55,
+    "estimated": true
+  },
+  {
+    "scene": "cold",
+    "index": 2,
+    "text": "It hit the air at more than eighteen kilometres a second, and exploded twenty-three kilometres up.",
+    "file": "S79-chelyabinsk-belt/vo/cold-02.wav",
+    "seconds": 6.77,
+    "pauseAfter": 0.55,
+    "estimated": true
+  },
+  {
+    "scene": "cold",
+    "index": 3,
+    "text": "The blast put hundreds of tons of dust into the stratosphere.",
+    "file": "S79-chelyabinsk-belt/vo/cold-03.wav",
+    "seconds": 4.64,
+    "pauseAfter": 0.55,
+    "estimated": true
+  },
+  {
+    "scene": "cold",
+    "index": 4,
+    "text": "Hours later, a NASA and NOAA satellite found the plume forty kilometres up, heading east at more than three hundred kilometres an hour.",
+    "file": "S79-chelyabinsk-belt/vo/cold-04.wav",
+    "seconds": 9.7,
+    "pauseAfter": 0.55,
+    "estimated": true
+  },
+  {
+    "scene": "cold",
+    "index": 5,
+    "text": "Within four days, its fastest part had gone all the way around the northern hemisphere, back to Chelyabinsk.",
+    "file": "S79-chelyabinsk-belt/vo/cold-05.wav",
+    "seconds": 7.68,
+    "pauseAfter": 0.55,
+    "estimated": true
+  },
+  {
+    "scene": "cold",
+    "index": 6,
+    "text": "At least three months later, a belt of its dust was still circling the planet.",
+    "file": "S79-chelyabinsk-belt/vo/cold-06.wav",
+    "seconds": 6.36,
+    "pauseAfter": 0.55,
+    "estimated": true
+  },
+  {
+    "scene": "cold",
+    "index": 7,
+    "text": "So how big was the rock that made a new dust belt around the Earth?",
+    "file": "S79-chelyabinsk-belt/vo/cold-07.wav",
+    "seconds": 6.26,
+    "pauseAfter": 0.55,
+    "estimated": true
+  },
+  {
+    "scene": "cold",
+    "index": 8,
+    "text": "The full video on our channel has the answer. Like and subscribe so you don't miss the next one.",
+    "file": "S79-chelyabinsk-belt/vo/cold-08.wav",
+    "seconds": 8.06,
+    "pauseAfter": 0.55,
+    "estimated": true
+  }
+]

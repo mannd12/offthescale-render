@@ -1,0 +1,83 @@
+[
+  {
+    "scene": "cold",
+    "index": 0,
+    "text": "This volcano grew out of a cornfield, and then kept erupting for nine years.",
+    "file": "S80-paricutin-field/vo/cold-00.wav",
+    "seconds": 5.96,
+    "pauseAfter": 0.55,
+    "estimated": true
+  },
+  {
+    "scene": "cold",
+    "index": 1,
+    "text": "It was Parícutin, in Mexico, and it appeared in 1943.",
+    "file": "S80-paricutin-field/vo/cold-01.wav",
+    "seconds": 4.43,
+    "pauseAfter": 0.55,
+    "estimated": true
+  },
+  {
+    "scene": "cold",
+    "index": 2,
+    "text": "For scientists, it was the first time in modern history they could study the birth of a volcano.",
+    "file": "S80-paricutin-field/vo/cold-02.wav",
+    "seconds": 7.58,
+    "pauseAfter": 0.55,
+    "estimated": true
+  },
+  {
+    "scene": "cold",
+    "index": 3,
+    "text": "By the end, it had thrown out about one point three cubic kilometres of ash and rock.",
+    "file": "S80-paricutin-field/vo/cold-03.wav",
+    "seconds": 7.17,
+    "pauseAfter": 0.55,
+    "estimated": true
+  },
+  {
+    "scene": "cold",
+    "index": 4,
+    "text": "It poured out a similar amount of lava too. But the official scale of eruptions doesn't count lava.",
+    "file": "S80-paricutin-field/vo/cold-04.wav",
+    "seconds": 7.66,
+    "pauseAfter": 0.55,
+    "estimated": true
+  },
+  {
+    "scene": "cold",
+    "index": 5,
+    "text": "On volume alone, its ash and rock would seem to qualify it for a level five.",
+    "file": "S80-paricutin-field/vo/cold-05.wav",
+    "seconds": 6.77,
+    "pauseAfter": 0.55,
+    "estimated": true
+  },
+  {
+    "scene": "cold",
+    "index": 6,
+    "text": "But Parícutin isn't rated a five.",
+    "file": "S80-paricutin-field/vo/cold-06.wav",
+    "seconds": 2.61,
+    "pauseAfter": 0.55,
+    "estimated": true
+  },
+  {
+    "scene": "cold",
+    "index": 7,
+    "text": "So what did it get, and why? The answer shows what the scale is really measuring.",
+    "file": "S80-paricutin-field/vo/cold-07.wav",
+    "seconds": 6.95,
+    "pauseAfter": 0.55,
+    "estimated": true
+  },
+  {
+    "scene": "cold",
+    "index": 8,
+    "text": "The full video on our channel has the answer. Like and subscribe so you don't miss the next one.",
+    "file": "S80-paricutin-field/vo/cold-08.wav",
+    "seconds": 8.06,
+    "pauseAfter": 0.55,
+    "estimated": true
+  }
+]

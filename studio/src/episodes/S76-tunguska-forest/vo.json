@@ -1,0 +1,83 @@
+[
+  {
+    "scene": "cold",
+    "index": 0,
+    "text": "An explosion in the sky knocked over millions of trees in this Siberian forest.",
+    "file": "S76-tunguska-forest/vo/cold-00.wav",
+    "seconds": 5.86,
+    "pauseAfter": 0.55,
+    "estimated": true
+  },
+  {
+    "scene": "cold",
+    "index": 1,
+    "text": "It was the thirtieth of June, 1908, at a place called Tunguska.",
+    "file": "S76-tunguska-forest/vo/cold-01.wav",
+    "seconds": 5.24,
+    "pauseAfter": 0.55,
+    "estimated": true
+  },
+  {
+    "scene": "cold",
+    "index": 2,
+    "text": "It was so remote that the first expedition, in 1921, couldn't reach it. The next got there in 1927, nineteen years later.",
+    "file": "S76-tunguska-forest/vo/cold-02.wav",
+    "seconds": 9.58,
+    "pauseAfter": 0.55,
+    "estimated": true
+  },
+  {
+    "scene": "cold",
+    "index": 3,
+    "text": "Even then, near the centre, trees were still standing, but with broken branches, stripped of their bark.",
+    "file": "S76-tunguska-forest/vo/cold-03.wav",
+    "seconds": 7.47,
+    "pauseAfter": 0.55,
+    "estimated": true
+  },
+  {
+    "scene": "cold",
+    "index": 4,
+    "text": "Around them, the fallen trees covered a butterfly-shaped area of eight hundred and thirty square miles.",
+    "file": "S76-tunguska-forest/vo/cold-04.wav",
+    "seconds": 6.77,
+    "pauseAfter": 0.55,
+    "estimated": true
+  },
+  {
+    "scene": "cold",
+    "index": 5,
+    "text": "The object may have exploded about six miles up, and most likely vaporised.",
+    "file": "S76-tunguska-forest/vo/cold-05.wav",
+    "seconds": 5.55,
+    "pauseAfter": 0.55,
+    "estimated": true
+  },
+  {
+    "scene": "cold",
+    "index": 6,
+    "text": "Seismic instruments hundreds of miles away recorded the shock.",
+    "file": "S76-tunguska-forest/vo/cold-06.wav",
+    "seconds": 3.83,
+    "pauseAfter": 0.55,
+    "estimated": true
+  },
+  {
+    "scene": "cold",
+    "index": 7,
+    "text": "So if no piece of it has ever been tied to the blast, how big was it?",
+    "file": "S76-tunguska-forest/vo/cold-07.wav",
+    "seconds": 7.17,
+    "pauseAfter": 0.55,
+    "estimated": true
+  },
+  {
+    "scene": "cold",
+    "index": 8,
+    "text": "The full video on our channel has the answer. Like and subscribe so you don't miss the next one.",
+    "file": "S76-tunguska-forest/vo/cold-08.wav",
+    "seconds": 8.06,
+    "pauseAfter": 0.55,
+    "estimated": true
+  }
+]

@@ -1,0 +1,83 @@
+[
+  {
+    "scene": "cold",
+    "index": 0,
+    "text": "NASA calculated that this earthquake made every day on Earth a little shorter.",
+    "file": "S78-chile-day/vo/cold-00.wav",
+    "seconds": 5.45,
+    "pauseAfter": 0.55,
+    "estimated": true
+  },
+  {
+    "scene": "cold",
+    "index": 1,
+    "text": "It struck Chile on the twenty-seventh of February, 2010.",
+    "file": "S78-chile-day/vo/cold-01.wav",
+    "seconds": 3.93,
+    "pauseAfter": 0.55,
+    "estimated": true
+  },
+  {
+    "scene": "cold",
+    "index": 2,
+    "text": "By that calculation, each day lost about one point two six millionths of a second.",
+    "file": "S78-chile-day/vo/cold-02.wav",
+    "seconds": 6.36,
+    "pauseAfter": 0.55,
+    "estimated": true
+  },
+  {
+    "scene": "cold",
+    "index": 3,
+    "text": "It should also have moved the axis Earth's mass is balanced around, by about eight centimetres.",
+    "file": "S78-chile-day/vo/cold-03.wav",
+    "seconds": 6.77,
+    "pauseAfter": 0.55,
+    "estimated": true
+  },
+  {
+    "scene": "cold",
+    "index": 4,
+    "text": "The odd part: the same model says Sumatra's much bigger quake in 2004 shortened the day more, but moved the axis less: about seven centimetres.",
+    "file": "S78-chile-day/vo/cold-04.wav",
+    "seconds": 10.62,
+    "pauseAfter": 0.55,
+    "estimated": true
+  },
+  {
+    "scene": "cold",
+    "index": 5,
+    "text": "Chile is farther from the equator, and its fault dips a little more steeply, so it was better at moving mass up and down.",
+    "file": "S78-chile-day/vo/cold-05.wav",
+    "seconds": 10.11,
+    "pauseAfter": 0.55,
+    "estimated": true
+  },
+  {
+    "scene": "cold",
+    "index": 6,
+    "text": "These are early model predictions, and NASA expected them to change.",
+    "file": "S78-chile-day/vo/cold-06.wav",
+    "seconds": 4.74,
+    "pauseAfter": 0.55,
+    "estimated": true
+  },
+  {
+    "scene": "cold",
+    "index": 7,
+    "text": "So how big was Chile's earthquake, and how does it rank among the largest?",
+    "file": "S78-chile-day/vo/cold-07.wav",
+    "seconds": 5.96,
+    "pauseAfter": 0.55,
+    "estimated": true
+  },
+  {
+    "scene": "cold",
+    "index": 8,
+    "text": "The full video on our channel has the answer. Like and subscribe so you don't miss the next one.",
+    "file": "S78-chile-day/vo/cold-08.wav",
+    "seconds": 8.06,
+    "pauseAfter": 0.55,
+    "estimated": true
+  }
+]

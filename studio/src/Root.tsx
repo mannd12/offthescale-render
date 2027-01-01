@@ -133,6 +133,13 @@ import { ShortS70, timeline as s70 } from "./episodes/S70-moon-fills-sky/Short";
 import { ShortS71, timeline as s71 } from "./episodes/S71-ninety-two-thousand/Short";
 import { ShortS72, timeline as s72 } from "./episodes/S72-quarter-percent/Short";
 import { ShortS73, timeline as s73 } from "./episodes/S73-jupiter-sahara/Short";
+import { ShortS74, timeline as s74 } from "./episodes/S74-tambora-sea/Short";
+import { ShortS75, timeline as s75 } from "./episodes/S75-hebgen-geysers/Short";
+import { ShortS76, timeline as s76 } from "./episodes/S76-tunguska-forest/Short";
+import { ShortS77, timeline as s77 } from "./episodes/S77-pinatubo-typhoon/Short";
+import { ShortS78, timeline as s78 } from "./episodes/S78-chile-day/Short";
+import { ShortS79, timeline as s79 } from "./episodes/S79-chelyabinsk-belt/Short";
+import { ShortS80, timeline as s80 } from "./episodes/S80-paricutin-field/Short";
 import { SkitX01, timeline as x01 } from "./episodes/X01-skit-sharks/Skit";
 // Suppose Then (second channel, Desktop\What If): voice audition only; its kit lives in lib/suppose with its own entry
 import { AUDITIONS as SUPPOSE_AUDITIONS } from "./lib/suppose/audition";
@@ -297,6 +304,13 @@ export const Root: React.FC = () => (
     <Composition id="s71-short" component={ShortS71} durationInFrames={s71.totalFrames} fps={FPS} width={1080} height={1920} />
     <Composition id="s72-short" component={ShortS72} durationInFrames={s72.totalFrames} fps={FPS} width={1080} height={1920} />
     <Composition id="s73-short" component={ShortS73} durationInFrames={s73.totalFrames} fps={FPS} width={1080} height={1920} />
+    <Composition id="s74-short" component={ShortS74} durationInFrames={s74.totalFrames} fps={FPS} width={1080} height={1920} />
+    <Composition id="s75-short" component={ShortS75} durationInFrames={s75.totalFrames} fps={FPS} width={1080} height={1920} />
+    <Composition id="s76-short" component={ShortS76} durationInFrames={s76.totalFrames} fps={FPS} width={1080} height={1920} />
+    <Composition id="s77-short" component={ShortS77} durationInFrames={s77.totalFrames} fps={FPS} width={1080} height={1920} />
+    <Composition id="s78-short" component={ShortS78} durationInFrames={s78.totalFrames} fps={FPS} width={1080} height={1920} />
+    <Composition id="s79-short" component={ShortS79} durationInFrames={s79.totalFrames} fps={FPS} width={1080} height={1920} />
+    <Composition id="s80-short" component={ShortS80} durationInFrames={s80.totalFrames} fps={FPS} width={1080} height={1920} />
     {/* experiment, owner 2026-10-23: animated two-character skit pilot (episodes/X01-skit-sharks) */}
     <Composition id="x01-skit" component={SkitX01} durationInFrames={x01.totalFrames} fps={FPS} width={1080} height={1920} />
 
