@@ -6,8 +6,8 @@ import { EarthDisc, Head, Qmark, SKY, Seismo, Stamp } from "../S74-tambora-sea/k
 import vo from "./vo.json";
 
 /**
- * S78 - NASA worked out that this earthquake made every day shorter (episodes/S78-chile-day). For L06, answered at 5:33.
- * Claims (sources.md, S78-A = NASA/JPL release, 2 March 2010): the quake should have shortened each day by about 1.26
+ * S78 - NASA calculated this earthquake should have made every day shorter (episodes/S78-chile-day). For L06, answered at 5:33.
+ * Claims (sources.md, S78-A = NASA/JPL release, 2 March 2010; S78-B = JPL 2011, same numbers): the quake should have shortened each day by about 1.26
  * microseconds; Chile, 27 Feb 2010; figure axis about 8 cm; Sumatra 2004, much bigger, 6.8 microseconds but about 7 cm;
  * mid-latitudes and a slightly steeper fault; preliminary, likely to change. Withheld: 8.8 and the ranking: a ladder, "?".
  */
@@ -31,7 +31,7 @@ const DayDial: React.FC<{ x: number; y: number; r: number; sweep: number; gap?: 
   );
 };
 
-/** a - hook: NASA calculated this earthquake made every day a little shorter. */
+/** a - hook: NASA calculated this earthquake should have made every day a little shorter. */
 const a1: Shot = ({ f, n }) => (
   <g>
     <Sky stops={SKY.night} x={0} y={0} w={W} h={1920} />

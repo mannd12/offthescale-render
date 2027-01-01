@@ -77,7 +77,7 @@ const c1: Shot = ({ f }) => (
   </g>
 );
 
-/** d - about 1.3 km³ of ash and rock (over the nine years). */
+/** d - about 1.3 km³ of ash and rock. One shot: no time bar here, since "over 9 years" beside the volume is half the withheld reason. */
 const Stack: React.FC<{ x: number; k: number; color: string; n?: number }> = ({ x, k, color, n = 12 }) => (
   <g>
     {Array.from({ length: n }, (_, i) => {
@@ -96,23 +96,6 @@ const d1: Shot = ({ f, n }) => {
       <Stack x={540} k={k} color={ASHC} />
       <Head y={190} text={`${(1.3 * k).toFixed(1)} km³`} max={130} />
       <Plaque x={540} y={350} text="OF ASH AND ROCK" size={62} bg={C.ink} fg={C.cream} />
-    </g>
-  );
-};
-const d2: Shot = ({ f, n }) => {
-  const k = ez(f, 0, Math.round(n * 0.8));
-  return (
-    <g>
-      <Sky stops={SKY.dusk} x={0} y={0} w={W} h={1920} />
-      <Ground y={GY} color="#4A140C" edge="#7A3418" />
-      <Stack x={540} k={1} color={ASHC} />
-      <rect x={140} y={500} width={800} height={36} rx={18} fill={C.ink} />
-      <rect x={140} y={500} width={800 * k} height={36} rx={18} fill={C.amber} />
-      {Array.from({ length: 10 }, (_, i) => (
-        <rect key={i} x={140 + (i * 800) / 9 - 3} y={490} width={6} height={56} fill={C.cream} opacity={0.7} />
-      ))}
-      <Head y={190} text="1.3 km³" max={130} />
-      <Plaque x={540} y={350} text={`OVER ${Math.max(1, Math.round(9 * k))} ${Math.round(9 * k) === 1 ? "YEAR" : "YEARS"}`} size={62} bg={C.ink} fg={C.cream} />
     </g>
   );
 };
@@ -213,4 +196,4 @@ const end: Shot = ({ f }) => (
   </EndShot>
 );
 
-export const ShortS80 = makeShort(timeline, [[a1, a2], [b1, b2], [c1], [d1, d2], [e1, e2], [f1], [g1], [h1], [end]]);
+export const ShortS80 = makeShort(timeline, [[a1, a2], [b1, b2], [c1], [d1], [e1, e2], [f1], [g1], [h1], [end]]);

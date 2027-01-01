@@ -7,8 +7,8 @@ import { Ash, AshFall, Head, Qmark, SKY, Sea, Stamp, Thermo, Volcano, fmt } from
 import vo from "./vo.json";
 
 /**
- * S74 - Most of this giant eruption's ash fell into the sea (episodes/S74-tambora-sea). For L07, answered at 5:14 (VEI 7).
- * Claims (sources.md): one of the largest in 10,000 years and most ash into the sea (S74-A, L07 #43); Tambora, Indonesia,
+ * S74 - The eruption that almost vanished from the rock record (episodes/S74-tambora-sea). For L07, answered at 5:14 (VEI 7).
+ * Claims (sources.md): one of the largest in 10,000 years and most ash fell far away, over sea and islands (S74-A); Tambora, Indonesia,
  * April 1815 (#39, #40); peak lost, caldera 6 km wide and over 1 km deep (#40); sunlight dimmed, 1816 the year without a
  * summer (#41); ash over more than 500,000 km² of the Java Sea and islands (S74-A); known only from 1815 reports, can almost
  * vanish from the rock record (S74-B, #43). Withheld: level seven, 150+ km³, "largest": a blank ladder and a "?".
@@ -26,7 +26,7 @@ const Islands: React.FC<{ y: number; xs: number[] }> = ({ y, xs }) => (
   </g>
 );
 
-/** a - hook: one of the biggest in 10,000 years, most of its ash into the sea. First frame shows the claim in words. */
+/** a - hook: one of the biggest in 10,000 years, most of its ash fell far away, over the sea and its islands. First frame shows the claim in words. */
 const a1: Shot = ({ f, n }) => (
   <g>
     <Sky stops={SKY.ember} x={0} y={0} w={W} h={1920} />
@@ -34,7 +34,7 @@ const a1: Shot = ({ f, n }) => (
     <Volcano x={420} y={SEA_Y} w={620} h={330} glow={1} f={f} />
     <Sea f={f} y={SEA_Y} />
     <Head y={190} text="MOST OF ITS ASH" max={96} />
-    <Head y={340} text="FELL INTO THE SEA" max={84} fg={C.cream} />
+    <Head y={340} text="FELL FAR AWAY" max={84} fg={C.cream} />
   </g>
 );
 const a2: Shot = ({ f, n }) => (
@@ -49,7 +49,7 @@ const a2: Shot = ({ f, n }) => (
       const u = ((f / Math.max(1, n)) * 2 + i * 0.17) % 1;
       return <ellipse key={i} cx={x} cy={SEA_Y + 20} rx={30 + 60 * u} ry={8 + 14 * u} fill="none" stroke="#E6F8FF" strokeWidth={5} opacity={1 - u} />;
     })}
-    <Head y={190} text="INTO THE SEA" max={110} />
+    <Head y={190} text="OVER SEA AND ISLANDS" max={110} />
   </g>
 );
 

@@ -2,9 +2,9 @@
   {
     "scene": "cold",
     "index": 0,
-    "text": "This volcano had one of the biggest eruptions in ten thousand years, and most of its ash fell into the sea.",
+    "text": "This volcano had one of the biggest eruptions in ten thousand years, and most of its ash fell far away, over the sea and its islands.",
     "file": "S74-tambora-sea/vo/cold-00.wav",
-    "seconds": 8.79,
+    "seconds": 10.92,
     "pauseAfter": 0.55,
     "estimated": true
   },

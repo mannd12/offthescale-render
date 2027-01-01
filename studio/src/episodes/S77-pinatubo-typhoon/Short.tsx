@@ -7,7 +7,7 @@ import vo from "./vo.json";
 
 /**
  * S77 - This volcano erupted while a typhoon was passing (episodes/S77-pinatubo-typhoon). For L07, answered at 4:12 (VEI 6).
- * Claims (sources.md, USGS FS 113-97): a coincident typhoon blew the ash in all directions (L07 #33); Pinatubo, Philippines,
+ * Claims (sources.md, USGS FS 113-97): a coincident typhoon blew the lower ash in all directions (L07 #33); Pinatubo, Philippines,
  * 15 June 1991 (S77-A); ash cloud 35 km, tracked several times around the globe (#31, S77-B); fine ash to the Indian Ocean
  * (S77-B); nearly 20 million tons of SO2 into the stratosphere, about 0.5 °C cooler 1991-1993 (#32); summit collapsed, caldera
  * 2.5 km (S77-C, #31); second-largest eruption of the century (S77-A). Withheld: level six and the volume: a ladder and a "?".
@@ -17,7 +17,7 @@ export const timeline = buildTimeline(vo as VoLine[]);
 const BASE = 1120;
 const GAS = "#F2D04A";
 
-/** a - hook: erupted while a typhoon was passing; the winds blew the ash in every direction. */
+/** a - hook: erupted while a typhoon was passing; the winds blew the lower ash in every direction. */
 const a1: Shot = ({ f, n }) => (
   <g>
     <Sky stops={SKY.storm} x={0} y={0} w={W} h={1920} />
@@ -42,7 +42,7 @@ const a2: Shot = ({ f, n }) => {
         const r = mix(220, 420, k);
         return <path key={i} d={`M${540 + Math.cos(a) * r} ${760 + Math.sin(a) * r} l ${Math.cos(a) * 60} ${Math.sin(a) * 60}`} stroke={C.amber} strokeWidth={16} strokeLinecap="round" />;
       })}
-      <Head y={190} text="ASH IN EVERY" max={110} />
+      <Head y={190} text="LOW ASH IN EVERY" max={110} />
       <Plaque x={540} y={350} text="DIRECTION" size={70} bg={C.ink} fg={C.cream} />
     </g>
   );

@@ -136,7 +136,7 @@ jobs:
         if: inputs.episode != ''
         with:
           python-version: "3.12"
-          cache: pip
+          cache: ${{ inputs.kind == 'still' && '' || 'pip' }}  # a still run installs nothing, and an empty pip cache fails the post step
           cache-dependency-path: studio/scripts/requirements-tts.txt
 
       # the Whisper model (~150 MB) for alignment + audio QA, downloaded once, runner-side only

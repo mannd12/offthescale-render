@@ -229,7 +229,7 @@ const g1: Shot = ({ f, n }) => (
   </g>
 );
 
-/** h - if no piece of it has ever been tied to the blast, how big was it? (withheld: the size) */
+/** h - if no piece of it has ever been proven to come from the blast, how big was it? (withheld: the size) */
 const h1: Shot = ({ f }) => (
   <g>
     <Sky stops={SKY.dusk} x={0} y={0} w={W} h={1920} />
@@ -240,7 +240,7 @@ const h1: Shot = ({ f }) => (
     <rect x={160} y={520} width={760} height={90} rx={45} fill="none" stroke={C.cream} strokeWidth={10} strokeDasharray="30 18" />
     <Qmark f={f} x={540} y={800} size={300} />
     <Head y={190} text="HOW BIG WAS IT?" max={100} />
-    <Plaque x={540} y={350} text="NO PIECE TIED TO IT" size={52} bg={C.ink} fg={C.cream} />
+    <Plaque x={540} y={350} text="NO PIECE PROVEN" size={52} bg={C.ink} fg={C.cream} />
   </g>
 );
 

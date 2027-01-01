@@ -2,9 +2,9 @@
   {
     "scene": "cold",
     "index": 0,
-    "text": "This volcano erupted while a typhoon was passing, and the storm's winds blew its ash in every direction.",
+    "text": "This volcano erupted while a typhoon was passing, and the storm's winds blew its lower ash in every direction.",
     "file": "S77-pinatubo-typhoon/vo/cold-00.wav",
-    "seconds": 7.58,
+    "seconds": 7.98,
     "pauseAfter": 0.55,
     "estimated": true
   },

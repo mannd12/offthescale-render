@@ -20,9 +20,9 @@
   {
     "scene": "cold",
     "index": 2,
-    "text": "It was so remote that the first expedition, in 1921, couldn't reach it. The next got there in 1927, nineteen years later.",
+    "text": "It was so remote that the first expedition, in 1921, couldn't reach it. Not until 1927 did one get there, nineteen years later.",
     "file": "S76-tunguska-forest/vo/cold-02.wav",
-    "seconds": 9.58,
+    "seconds": 9.98,
     "pauseAfter": 0.55,
     "estimated": true
   },
@@ -65,9 +65,9 @@
   {
     "scene": "cold",
     "index": 7,
-    "text": "So if no piece of it has ever been tied to the blast, how big was it?",
+    "text": "So if no piece of it has ever been proven to come from the blast, how big was it?",
     "file": "S76-tunguska-forest/vo/cold-07.wav",
-    "seconds": 7.17,
+    "seconds": 7.98,
     "pauseAfter": 0.55,
     "estimated": true
   },

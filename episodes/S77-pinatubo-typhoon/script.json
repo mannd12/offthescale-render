@@ -10,7 +10,7 @@
       "name": "Cold open",
       "lines": [
         {
-          "text": "This volcano erupted while a typhoon was passing, and the storm's winds blew its ash in every direction.",
+          "text": "This volcano erupted while a typhoon was passing, and the storm's winds blew its lower ash in every direction.",
           "pause": 0.55,
           "cue": "caption: IT ERUPTED DURING A TYPHOON"
         },
