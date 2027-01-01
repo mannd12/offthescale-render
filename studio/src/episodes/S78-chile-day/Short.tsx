@@ -144,7 +144,12 @@ const Pair: React.FC<{ y: number; label: string; a: number; b: number; ta: strin
     <rect x={90} y={y} width={880 * a * k} height={70} rx={20} fill="#9BD6E8" />
     <T x={110} y={y + 52} text={`SUMATRA ${ta}`} size={40} color={C.ink} halo="#9BD6E8" align="start" opacity={k} />
     <rect x={90} y={y + 90} width={880 * b * k} height={70} rx={20} fill={C.amber} />
-    <T x={110} y={y + 142} text={`CHILE ${tb}`} size={40} color={C.ink} halo={C.amber} align="start" opacity={k} />
+    {b < 0.45 ? (
+      // a short bar cannot hold its label: put it just past the bar end, in cream
+      <T x={90 + 880 * b * k + 24} y={y + 142} text={`CHILE ${tb}`} size={40} color={C.cream} align="start" opacity={k} />
+    ) : (
+      <T x={110} y={y + 142} text={`CHILE ${tb}`} size={40} color={C.ink} halo={C.amber} align="start" opacity={k} />
+    )}
   </g>
 );
 const e2: Shot = ({ f, n }) => {
